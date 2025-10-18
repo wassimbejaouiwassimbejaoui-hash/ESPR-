@@ -1,0 +1,506 @@
+<!DOCTYPE html>
+<html lang="fr">
+    <head>
+        <meta charset="utf-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no" />
+        <meta name="description" content="ESPR - Design Classique" />
+        <title>ESPR - Design Classique</title>
+        <link rel="icon" type="image/x-icon" href="assets/favicon.ico" />
+        <!-- Font Awesome icons -->
+        <script src="https://use.fontawesome.com/releases/v6.3.0/js/all.js" crossorigin="anonymous"></script>
+        <!-- Google fonts-->
+        <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700;900&family=Roboto+Condensed:wght@300;400;700&display=swap" rel="stylesheet" />
+        <!-- Core theme CSS -->
+        <link href="css/styles.css" rel="stylesheet" />
+        <!-- Classic Theme CSS -->
+        <link href="css/classic-theme.css" rel="stylesheet" />
+        <!-- AOS Animation Library -->
+        <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet" />
+    </head>
+    <body>
+        <!-- Navigation fixe sobre -->
+        <nav class="navbar navbar-expand-lg navbar-light fixed-top" id="mainNav">
+            <div class="container px-4 px-lg-5">
+                <a class="navbar-brand" href="index.html">ESPR</a>
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarResponsive">
+                    <i class="fas fa-bars"></i>
+                </button>
+                <div class="collapse navbar-collapse" id="navbarResponsive">
+                    <ul class="navbar-nav ms-auto">
+                        <li class="nav-item"><a class="nav-link" href="about.html">Qui sommes-nous</a></li>
+                        <li class="nav-item dropdown">
+                            <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown">
+                                Services
+                            </a>
+                            <ul class="dropdown-menu">
+                                <li><a class="dropdown-item" href="services.html">Tous les services</a></li>
+                                <li><hr class="dropdown-divider"></li>
+                                <li><a class="dropdown-item" href="services.html#methodes">Méthodes</a></li>
+                                <li><a class="dropdown-item" href="services.html#etudes">Études d'outillages</a></li>
+                                <li><a class="dropdown-item" href="services.html#programmation">Programmation FAO</a></li>
+                            </ul>
+                        </li>
+                        <li class="nav-item"><a class="nav-link" href="software.html">Logiciels</a></li>
+                        <li class="nav-item"><a class="nav-link" href="realisations.html">Réalisations</a></li>
+                        <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+
+        <!-- Grand slider hero en plein écran -->
+        <section class="hero-slider">
+            <div class="hero-slide active">
+                <div class="hero-content">
+                    <h1>Excellence en Ingénierie Mécanique</h1>
+                    <p>Des solutions innovantes pour l'industrie de précision depuis plus de 15 ans</p>
+                    <div class="d-flex gap-3 justify-content-center">
+                        <button class="btn btn-classic-white">Découvrir nos services</button>
+                        <button class="btn btn-classic-white">Nous contacter</button>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="hero-slide">
+                <div class="hero-content">
+                    <h1>Optimisation de Production</h1>
+                    <p>Augmentez votre productivité avec nos applications sur mesure</p>
+                    <div class="d-flex gap-3 justify-content-center">
+                        <button class="btn btn-classic-white">Voir nos logiciels</button>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="hero-slide">
+                <div class="hero-content">
+                    <h1>Qualité & Précision</h1>
+                    <p>Contrôle tridimensionnel et méthodes d'usinage avancées</p>
+                    <div class="d-flex gap-3 justify-content-center">
+                        <button class="btn btn-classic-white">Nos réalisations</button>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Slider controls -->
+            <div class="slider-controls">
+                <span class="slider-dot active" onclick="goToSlide(0)"></span>
+                <span class="slider-dot" onclick="goToSlide(1)"></span>
+                <span class="slider-dot" onclick="goToSlide(2)"></span>
+            </div>
+        </section>
+
+        <!-- Section Produits Phares -->
+        <section class="py-5" style="background: #f8f9fa;">
+            <div class="container px-4 px-lg-5">
+                <h2 class="section-title">Nos Services Phares</h2>
+                <p class="section-subtitle">Des solutions professionnelles adaptées à vos besoins</p>
+                
+                <!-- Cartes produits en grille responsive -->
+                <div class="products-grid">
+                    <!-- Carte 1 -->
+                    <div class="product-card">
+                        <img src="assets/img/1.jpg" alt="Méthodes d'usinage" class="product-card-image">
+                        <div class="product-card-body">
+                            <h3 class="product-card-title">Méthodes d'usinage</h3>
+                            <p class="product-card-text">
+                                Optimisation complète de vos processus de fabrication avec macro gamme, gamme d'usinage détaillée et préconisations d'outils coupants.
+                            </p>
+                            <button class="btn btn-classic">En savoir plus</button>
+                        </div>
+                    </div>
+                    
+                    <!-- Carte 2 -->
+                    <div class="product-card">
+                        <img src="assets/img/20.jpg" alt="Études d'outillages" class="product-card-image">
+                        <div class="product-card-body">
+                            <h3 class="product-card-title">Études d'outillages</h3>
+                            <p class="product-card-text">
+                                Conception 3D d'outillages sur mesure et réalisation de plans de fabrication 2D détaillés pour vos projets spécifiques.
+                            </p>
+                            <button class="btn btn-classic">En savoir plus</button>
+                        </div>
+                    </div>
+                    
+                    <!-- Carte 3 -->
+                    <div class="product-card">
+                        <img src="assets/img/14.jpg" alt="Programmation FAO" class="product-card-image">
+                        <div class="product-card-body">
+                            <h3 class="product-card-title">Programmation FAO</h3>
+                            <p class="product-card-text">
+                                Programmation avancée avec simulation complète, optimisation des parcours d'outils et génération de programmes CN.
+                            </p>
+                            <button class="btn btn-classic">En savoir plus</button>
+                        </div>
+                    </div>
+                    
+                    <!-- Carte 4 -->
+                    <div class="product-card">
+                        <img src="assets/img/21.jpg" alt="Contrôle 3D" class="product-card-image">
+                        <div class="product-card-body">
+                            <h3 class="product-card-title">Contrôle Tridimensionnel</h3>
+                            <p class="product-card-text">
+                                Garantie de qualité dimensionnelle avec technologies de mesure 3D avancées, gamme de contrôle et programmation hors ligne.
+                            </p>
+                            <button class="btn btn-classic">En savoir plus</button>
+                        </div>
+                    </div>
+                    
+                    <!-- Carte 5 -->
+                    <div class="product-card">
+                        <img src="assets/img/15.jpg" alt="Applications Standard" class="product-card-image">
+                        <div class="product-card-body">
+                            <h3 class="product-card-title">Applications Standard</h3>
+                            <p class="product-card-text">
+                                Logiciels prêts à l'emploi pour optimiser vos temps de cycle, réduire les coûts et analyser les performances en temps réel.
+                            </p>
+                            <button class="btn btn-classic">En savoir plus</button>
+                        </div>
+                    </div>
+                    
+                    <!-- Carte 6 -->
+                    <div class="product-card">
+                        <img src="assets/img/16.png" alt="Applications Personnalisées" class="product-card-image">
+                        <div class="product-card-body">
+                            <h3 class="product-card-title">Solutions Sur Mesure</h3>
+                            <p class="product-card-text">
+                                Développement d'applications personnalisées adaptées à vos processus spécifiques avec formation et support technique inclus.
+                            </p>
+                            <button class="btn btn-classic">En savoir plus</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section Expertise en Usinage & Conception Numérique -->
+        <section class="expertise-section py-5">
+            <div class="container px-4 px-lg-5">
+                <!-- En-tête de section -->
+                <div class="expertise-header text-center mb-5" data-aos="fade-up">
+                    <h2 class="expertise-title">Expertise en Usinage & Conception Numérique</h2>
+                    <p class="expertise-subtitle">Maîtrise des technologies de fabrication et des outils CAO avancés</p>
+                </div>
+
+                <!-- Section 1 - Processus d'usinage maîtrisés -->
+                <div class="expertise-content mb-5" data-aos="fade-up" data-aos-delay="100">
+                    <div class="expertise-card">
+                        <div class="expertise-card-header">
+                            <div class="expertise-icon-wrapper">
+                                <i class="fas fa-cog expertise-icon"></i>
+                            </div>
+                            <h3 class="expertise-card-title">Processus d'usinage maîtrisés</h3>
+                        </div>
+                        <div class="expertise-card-body">
+                            <div class="machining-tags">
+                                <span class="machining-tag" data-tooltip="Usinage de surfaces complexes avec fraises">
+                                    <i class="fas fa-tools"></i>
+                                    Fraisage
+                                </span>
+                                <span class="machining-tag" data-tooltip="Fabrication de pièces cylindriques">
+                                    <i class="fas fa-sync-alt"></i>
+                                    Tournage
+                                </span>
+                                <span class="machining-tag" data-tooltip="Montage et assemblage de composants">
+                                    <i class="fas fa-puzzle-piece"></i>
+                                    Assemblage
+                                </span>
+                                <span class="machining-tag" data-tooltip="Finition de surfaces planes">
+                                    <i class="fas fa-layer-group"></i>
+                                    Surfaçage
+                                </span>
+                                <span class="machining-tag" data-tooltip="Réalisation de trous précis">
+                                    <i class="fas fa-circle"></i>
+                                    Perçage
+                                </span>
+                                <span class="machining-tag" data-tooltip="Création de filetages internes et externes">
+                                    <i class="fas fa-bolt"></i>
+                                    Filetage
+                                </span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Section 2 - Logiciels spécialisés -->
+                <div class="software-grid" data-aos="fade-up" data-aos-delay="200">
+                    <!-- CATIA -->
+                    <div class="software-card">
+                        <div class="software-card-header">
+                            <div class="software-logo-wrapper catia">
+                                <i class="fas fa-cube"></i>
+                            </div>
+                            <h3 class="software-card-title">CATIA</h3>
+                            <span class="software-badge">CAO Avancée</span>
+                        </div>
+                        <div class="software-card-body">
+                            <div class="software-feature">
+                                <i class="fas fa-check-circle feature-icon"></i>
+                                <div class="feature-content">
+                                    <h4>Logiciel CAO pour l'aéronautique</h4>
+                                    <p>Solution de référence pour les industries de pointe</p>
+                                </div>
+                            </div>
+                            <div class="software-feature">
+                                <i class="fas fa-check-circle feature-icon"></i>
+                                <div class="feature-content">
+                                    <h4>Modélisation 3D paramétrique de précision</h4>
+                                    <p>Conception flexible et modifications rapides</p>
+                                </div>
+                            </div>
+                            <div class="software-feature">
+                                <i class="fas fa-check-circle feature-icon"></i>
+                                <div class="feature-content">
+                                    <h4>Simulation et programmation CNC intégrée</h4>
+                                    <p>De la conception à la fabrication en un seul outil</p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="software-progress">
+                            <div class="progress-label">
+                                <span>Niveau d'expertise</span>
+                                <span class="progress-value">95%</span>
+                            </div>
+                            <div class="progress-bar-wrapper">
+                                <div class="progress-bar-fill" style="width: 95%;"></div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Vericut -->
+                    <div class="software-card">
+                        <div class="software-card-header">
+                            <div class="software-logo-wrapper vericut">
+                                <i class="fas fa-microchip"></i>
+                            </div>
+                            <h3 class="software-card-title">Vericut</h3>
+                            <span class="software-badge">Simulation CNC</span>
+                        </div>
+                        <div class="software-card-body">
+                            <div class="software-feature">
+                                <i class="fas fa-check-circle feature-icon"></i>
+                                <div class="feature-content">
+                                    <h4>Logiciel de simulation d'usinage</h4>
+                                    <p>Validation virtuelle avant production réelle</p>
+                                </div>
+                            </div>
+                            <div class="software-feature">
+                                <i class="fas fa-check-circle feature-icon"></i>
+                                <div class="feature-content">
+                                    <h4>Vérification des parcours outils</h4>
+                                    <p>Optimisation des trajectoires et temps de cycle</p>
+                                </div>
+                            </div>
+                            <div class="software-feature">
+                                <i class="fas fa-check-circle feature-icon"></i>
+                                <div class="feature-content">
+                                    <h4>Détection des collisions et erreurs</h4>
+                                    <p>Prévention des incidents coûteux en production</p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="software-progress">
+                            <div class="progress-label">
+                                <span>Niveau d'expertise</span>
+                                <span class="progress-value">92%</span>
+                            </div>
+                            <div class="progress-bar-wrapper">
+                                <div class="progress-bar-fill" style="width: 92%;"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Section 3 - Avantages techniques -->
+                <div class="advantages-section mt-5" data-aos="fade-up" data-aos-delay="300">
+                    <h3 class="advantages-title text-center mb-4">Avantages techniques</h3>
+                    <div class="advantages-grid">
+                        <div class="advantage-card">
+                            <div class="advantage-icon-wrapper precision">
+                                <i class="fas fa-crosshairs"></i>
+                            </div>
+                            <h4 class="advantage-title">Précision et fiabilité des conceptions</h4>
+                            <p class="advantage-text">Garantie de conformité dimensionnelle et géométrique pour vos pièces les plus exigeantes</p>
+                            <div class="advantage-stats">
+                                <span class="stat-badge">±0.01mm</span>
+                            </div>
+                        </div>
+
+                        <div class="advantage-card">
+                            <div class="advantage-icon-wrapper prototype">
+                                <i class="fas fa-shield-alt"></i>
+                            </div>
+                            <h4 class="advantage-title">Réduction des risques en phase prototype</h4>
+                            <p class="advantage-text">Simulation complète avant fabrication pour éliminer les erreurs coûteuses</p>
+                            <div class="advantage-stats">
+                                <span class="stat-badge">-80% risques</span>
+                            </div>
+                        </div>
+
+                        <div class="advantage-card">
+                            <div class="advantage-icon-wrapper optimization">
+                                <i class="fas fa-tachometer-alt"></i>
+                            </div>
+                            <h4 class="advantage-title">Optimisation des temps de production</h4>
+                            <p class="advantage-text">Parcours outils optimisés et stratégies d'usinage efficaces pour maximiser la productivité</p>
+                            <div class="advantage-stats">
+                                <span class="stat-badge">+35% productivité</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Certifications et statistiques -->
+                <div class="certifications-section mt-5" data-aos="fade-up" data-aos-delay="400">
+                    <div class="certifications-grid">
+                        <div class="cert-item">
+                            <i class="fas fa-award cert-icon"></i>
+                            <div class="cert-content">
+                                <h5>15+ ans</h5>
+                                <p>d'expérience</p>
+                            </div>
+                        </div>
+                        <div class="cert-item">
+                            <i class="fas fa-project-diagram cert-icon"></i>
+                            <div class="cert-content">
+                                <h5>500+</h5>
+                                <p>projets réalisés</p>
+                            </div>
+                        </div>
+                        <div class="cert-item">
+                            <i class="fas fa-users cert-icon"></i>
+                            <div class="cert-content">
+                                <h5>100+</h5>
+                                <p>clients satisfaits</p>
+                            </div>
+                        </div>
+                        <div class="cert-item">
+                            <i class="fas fa-clock cert-icon"></i>
+                            <div class="cert-content">
+                                <h5>98%</h5>
+                                <p>respect des délais</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section CTA -->
+        <section class="py-5" style="background: linear-gradient(135deg, #1e3a6d 0%, #2c5aa0 100%);">
+            <div class="container px-4 px-lg-5 text-center">
+                <h2 class="text-white mb-4">Prêt à optimiser votre production ?</h2>
+                <p class="text-white mb-4" style="font-size: 1.2rem; opacity: 0.9;">
+                    Contactez-nous dès aujourd'hui pour discuter de votre projet
+                </p>
+                <button class="btn btn-classic-white">Demander un devis</button>
+            </div>
+        </section>
+
+        <!-- Footer classique -->
+        <footer class="footer-classic">
+            <div class="container px-4 px-lg-5">
+                <div class="row">
+                    <div class="col-md-4 mb-4">
+                        <h5 class="text-white mb-3">ESPR</h5>
+                        <p style="opacity: 0.8;">Excellence en ingénierie mécanique et solutions industrielles depuis 2008.</p>
+                    </div>
+                    <div class="col-md-4 mb-4">
+                        <h5 class="text-white mb-3">Liens rapides</h5>
+                        <ul style="list-style: none; padding: 0;">
+                            <li><a href="about.html">Qui sommes-nous</a></li>
+                            <li><a href="services.html">Services</a></li>
+                            <li><a href="contact.html">Contact</a></li>
+                        </ul>
+                    </div>
+                    <div class="col-md-4 mb-4">
+                        <h5 class="text-white mb-3">Contact</h5>
+                        <p style="opacity: 0.8;">
+                            <i class="fas fa-envelope me-2"></i>contact@espr.fr<br>
+                            <i class="fas fa-phone me-2"></i>+33 1 23 45 67 89
+                        </p>
+                    </div>
+                </div>
+                <hr style="border-color: rgba(255, 255, 255, 0.2); margin: 2rem 0 1rem;">
+                <p class="text-center mb-0" style="opacity: 0.7;">&copy; 2024 ESPR. Tous droits réservés.</p>
+            </div>
+        </footer>
+
+        <!-- Bootstrap core JS-->
+        <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.3/dist/js/bootstrap.bundle.min.js"></script>
+        
+        <!-- AOS Animation Library -->
+        <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+        
+        <!-- Slider Script -->
+        <script>
+            let currentSlide = 0;
+            const slides = document.querySelectorAll('.hero-slide');
+            const dots = document.querySelectorAll('.slider-dot');
+            
+            function showSlide(n) {
+                slides.forEach(slide => slide.classList.remove('active'));
+                dots.forEach(dot => dot.classList.remove('active'));
+                
+                currentSlide = (n + slides.length) % slides.length;
+                slides[currentSlide].classList.add('active');
+                dots[currentSlide].classList.add('active');
+            }
+            
+            function goToSlide(n) {
+                showSlide(n);
+            }
+            
+            function nextSlide() {
+                showSlide(currentSlide + 1);
+            }
+            
+            // Auto-advance slider every 5 seconds
+            setInterval(nextSlide, 5000);
+            
+            // Smooth scroll for navigation
+            document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+                anchor.addEventListener('click', function (e) {
+                    e.preventDefault();
+                    const target = document.querySelector(this.getAttribute('href'));
+                    if (target) {
+                        target.scrollIntoView({ behavior: 'smooth' });
+                    }
+                });
+            });
+            
+            // Initialize AOS
+            AOS.init({
+                duration: 800,
+                easing: 'ease-in-out',
+                once: true,
+                offset: 100
+            });
+            
+            // Tooltip functionality for machining tags
+            document.querySelectorAll('.machining-tag').forEach(tag => {
+                tag.addEventListener('mouseenter', function() {
+                    const tooltip = this.getAttribute('data-tooltip');
+                    if (tooltip) {
+                        const tooltipEl = document.createElement('div');
+                        tooltipEl.className = 'custom-tooltip';
+                        tooltipEl.textContent = tooltip;
+                        document.body.appendChild(tooltipEl);
+                        
+                        const rect = this.getBoundingClientRect();
+                        tooltipEl.style.left = rect.left + (rect.width / 2) - (tooltipEl.offsetWidth / 2) + 'px';
+                        tooltipEl.style.top = rect.top - tooltipEl.offsetHeight - 10 + 'px';
+                        
+                        this._tooltip = tooltipEl;
+                    }
+                });
+                
+                tag.addEventListener('mouseleave', function() {
+                    if (this._tooltip) {
+                        this._tooltip.remove();
+                        this._tooltip = null;
+                    }
+                });
+            });
+        </script>
+    </body>
+</html>

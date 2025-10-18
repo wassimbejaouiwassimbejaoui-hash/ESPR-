@@ -1,0 +1,15 @@
+{
+  "name": "grayscale-bootstrap-theme",
+  "version": "1.0.0",
+  "description": "Grayscale Bootstrap Theme with Vite Dev Server",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "devDependencies": {
+    "vite": "^5.0.0"
+  },
+  "dependencies": {}
+}
